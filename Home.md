@@ -1,4 +1,4 @@
-### Macrophage Analysis Wiki
+# Macrophage Analysis Wiki
 
 This is a short overview on the scripts an analysis provided in this repository. The analysis tools are written in Python 3.6, the following python modules need to be installed:
 * numpy 
@@ -14,7 +14,7 @@ This is a short overview on the scripts an analysis provided in this repository.
 
 The 
 
-# metafile
+### metafile
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|

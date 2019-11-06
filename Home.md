@@ -24,14 +24,12 @@ The workflow is shown in the diagram above. As input the following files need to
 
 ### Series of vessel images
 
-### X-Y postions
-
-### 
-
+### X-Y positions of macrophages
 
 ### Parameter file
 
 The parameter file has the following content
+
 {
 "data_directory": "/media/wgiese/DATA/Projects/Petya/for_wolfgang_oct19/"
 }

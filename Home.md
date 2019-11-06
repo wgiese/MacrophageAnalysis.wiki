@@ -10,7 +10,7 @@ This is a short overview on the scripts an analysis provided in this repository.
 
 ## Usage
 
-![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/workflow.svg)
+![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/workflow.svg)
 
 The workflow is shown in the diagram above. As input the following files need to be provided
 
@@ -23,6 +23,10 @@ The workflow is shown in the diagram above. As input the following files need to
 | mouse_2 | 2 weeks      |    vessel_file3.tif | macrophages_3.csv | 300 | 300 | 1| 0 | 2 |
 
 ### Series of vessel images
+
+Binary images containing segemented vessels
+
+![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)
 
 ### X-Y positions of macrophages
 

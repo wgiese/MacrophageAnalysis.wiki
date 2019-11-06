@@ -10,7 +10,7 @@ This is a short overview on the scripts an analysis provided in this repository.
 
 ## Usage
 
-![](https://github.com/wgiese/MacrophageAnalysis/blob/master/workflow.svg)
+![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/workflow.svg)
 
 
 

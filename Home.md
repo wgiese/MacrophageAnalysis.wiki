@@ -14,13 +14,30 @@ This is a short overview on the scripts an analysis provided in this repository.
 
 The workflow is shown in the diagram above. As input the following files need to be provided
 
-### metafile
+### Metafile
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
+
+### Series of vessel images
+
+### X-Y postions
+
+### 
+
+
+### Parameter file
+
+The parameter file has the following content
+{
+"data_directory": "/media/wgiese/DATA/Projects/Petya/for_wolfgang_oct19/"
+}
+
+
+
 
 
 ## Features

@@ -31,8 +31,16 @@ The workflow is shown in the diagram above. As input the following files need to
 The parameter file has the following content
 
 {
-"data_directory": "/media/wgiese/DATA/Projects/Petya/for_wolfgang_oct19/"
+    "data_directory": "/directory/to/your/data/",
+    "meta_data_file_1" : "meta_file_1",
+    "subfolder_vessel_images_1" : "subfolder_1",
+    "channels_dataset_1" : ["channel_name_1"],
+    "meta_data_file_2" : "meta_file_1",
+    "subfolder_vessel_images_2" : "subfolder_2",
+    "channels_dataset_2"  : ["channel_name_1","channel_name_2"]
 }
+
+Here you can adjust folder names and channel names etc.
 
 
 

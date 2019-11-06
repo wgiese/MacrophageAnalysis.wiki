@@ -29,7 +29,7 @@ The workflow is shown in the diagram above. As input the following files need to
 ### Parameter file
 
 The parameter file has the following content
-
+```
 {
     "data_directory": "/directory/to/your/data/",
 
@@ -45,6 +45,7 @@ The parameter file has the following content
 
     "channels_dataset_2"  : ["channel_name_1","channel_name_2"]
 }
+```
 
 Here you can adjust folder names and channel names etc.
 

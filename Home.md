@@ -12,8 +12,15 @@ This is a short overview on the scripts an analysis provided in this repository.
 
 ![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/workflow.svg)
 
+The 
 
+# metafile
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 Calculation of distances between macrophages and vessels 
 

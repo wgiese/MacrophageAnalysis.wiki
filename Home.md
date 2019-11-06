@@ -1,6 +1,15 @@
-### MacrophageAnalysis Wiki
+### Macrophage Analysis Wiki
 
-This is a short overview on the scripts an analysis provided in this repository. 
+This is a short overview on the scripts an analysis provided in this repository. The tools for image analysis are written in Python 3.6, the following python modules need to be installed:
+* numpy 
+* seaborn
+* matplotlib
+* pandas as pd
+* scipy
+* skimage
+
+
+
 
 Calculation of distances between macrophages and vessels 
 

@@ -42,6 +42,8 @@ The parameter file has the following content
 
 The following features can be calculated
 1. nearest distance of macrophages to the vessels
-2. normalized distance of macrophages to the vessels
-3. occupancy of vessels
-4. n-nearest neighbour ditances among macrophages
+2. nearest distance of macrophages to thick vessels (here thick is defined by a threshold on the area)
+3. nearest distance of macrophages to thin vessels (here thin is defined by a threshold on the area)
+4. normalized distance of macrophages to the vessels (here the distances are normalized to the distances that would stem from a completely random distribution)
+5. occupancy of vessels
+6. n-nearest neighbour ditances among macrophages

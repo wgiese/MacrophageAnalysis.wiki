@@ -62,3 +62,7 @@ The following features can be calculated
 4. normalized distance of macrophages to the vessels (here the distances are normalized to the distances that would stem from a completely random distribution)
 5. occupancy of vessels
 6. n-nearest neighbour ditances among macrophages
+
+### Acknowledgements
+
+![leducq _logo](https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png

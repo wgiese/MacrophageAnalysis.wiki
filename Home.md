@@ -12,7 +12,7 @@ This is a short overview on the scripts an analysis provided in this repository.
 
 ![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/workflow.svg)
 
-The 
+The workflow is shown in the diagram above. As input the following files need to be provided
 
 ### metafile
 
@@ -22,8 +22,11 @@ The
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
-Calculation of distances between macrophages and vessels 
 
-<math id="Pythagoras">
- dist(\Omega)
-</math>
+## Features
+
+The following features can be calculated
+1. nearest distance of macrophages to the vessels
+2. normalized distance of macrophages to the vessels
+3. occupancy of vessels
+4. n-nearest neighbour ditances among macrophages

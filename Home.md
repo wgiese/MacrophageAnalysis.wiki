@@ -18,9 +18,9 @@ The workflow is shown in the diagram above. As input the following files need to
 
 | mouse_name       | genotype          | analysis_file_vessels  | analysis_file_macrophages | x_resolution [um] | y_resolution [um] | vessel_channel | macrophage_channel_1 | macrophage_channel_2 |
 | ------------- |:-------------:| -----:| -----:|-----:|-----:| -----:| -----:| -----:|
-| mouse_1      | 4 weeks | vessel_file1.tif | macrophages_1.csv | 400 | 400| | | |
-| mouse_1      | 4 weeks      |   vessel_file2.tif | macrophages_2.csv | 400 | 400 | | | |
-| mouse_2 | 2 weeks      |    vessel_file3.tif | macrophages_3.csv | 300 | 300 | | | |
+| mouse_1      | 4 weeks | vessel_file1.tif | macrophages_1.csv | 400 | 400| 0| 1|2 |
+| mouse_1      | 4 weeks      |   vessel_file2.tif | macrophages_2.csv | 400 | 400 | 0 | 1 | 2|
+| mouse_2 | 2 weeks      |    vessel_file3.tif | macrophages_3.csv | 300 | 300 | 1| 0 | 2 |
 
 ### Series of vessel images
 

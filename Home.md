@@ -26,6 +26,12 @@ The workflow is shown in the diagram above. As input the following files need to
 
 ### X-Y positions of macrophages
 
+|     | X | Y |
+| ------------- |:-------------:| -----:|
+| 1 | 225 | 37 |
+| 1 | 186 | 220 |
+| 1 | 160 | 279 |
+
 ### Parameter file
 
 The parameter file has the following content

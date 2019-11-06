@@ -8,7 +8,7 @@ This is a short overview on the scripts an analysis provided in this repository.
 * scipy
 * skimage
 
-Usage.
+## Usage
 
 ![](https://github.com/wgiese/MacrophageAnalysis/blob/master/workflow.svg)
 

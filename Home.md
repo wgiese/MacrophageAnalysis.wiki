@@ -16,11 +16,11 @@ The workflow is shown in the diagram above. As input the following files need to
 
 ### Metafile
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| mouse_name       | genotype          | analysis_file_vessels  | analysis_file_macrophages
+| ------------- |:-------------:| -----:| -----:|
+| mouse_1      | 4 weeks | vessel_file1.tif | macrophages_1.csv |
+| mouse_1      | 4 weeks      |   vessel_file2.tif | macrophages_2.csv |
+| mouse_2 | 2 weeks      |    vessel_file3.tif | macrophages_3.csv |
 
 ### Series of vessel images
 

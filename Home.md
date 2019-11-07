@@ -10,7 +10,7 @@ This is a short overview on the scripts an analysis provided in this repository.
 
 ## Usage
 
-![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/workflow.svg)
+![workflow diagram](img align="center" src=https://github.com/wgiese/MacrophageAnalysis/blob/master/images/workflow.svg)
 
 The workflow is shown in the diagram above. As input the following files need to be provided
 
@@ -26,7 +26,7 @@ The workflow is shown in the diagram above. As input the following files need to
 
 Binary images containing segemented vessels
 
-![workflow diagram](img align="center" src = https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)
+![workflow diagram](img align="center" src=https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)
 
 ### X-Y positions of macrophages
 
@@ -75,4 +75,4 @@ The following features can be calculated
 
 ### Acknowledgements
 
-![leducq _logo](https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png)
+![leducq _logo](img align="center" src=https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png)

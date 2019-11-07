@@ -32,7 +32,7 @@ Binary images containing segemented vessels
 ![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)
 
 <p align="center">
-<img width="300" height="300" src=https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)>
+<img width="300" height="300" src="https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png">
 </p>
 
 ### X-Y positions of macrophages

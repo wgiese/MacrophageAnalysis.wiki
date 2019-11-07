@@ -9,9 +9,11 @@ This is a short overview on the scripts an analysis provided in this repository.
 * skimage
 
 ## Usage
-<p align="center">
+
+
 ![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/workflow.svg)
-</p>
+
+
 The workflow is shown in the diagram above. As input the following files need to be provided
 
 ### Metafile

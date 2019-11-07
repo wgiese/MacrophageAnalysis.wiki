@@ -28,8 +28,11 @@ The workflow is shown in the diagram above. As input the following files need to
 
 Binary images containing segemented vessels
 
-<p align="center">
+
 ![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)
+
+<p align="center">
+<img width="460" height="300" src=https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)>
 </p>
 
 ### X-Y positions of macrophages

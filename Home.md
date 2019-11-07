@@ -28,9 +28,6 @@ The workflow is shown in the diagram above. As input the following files need to
 
 Binary images containing segemented vessels
 
-
-![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)
-
 <p align="center">
 <img width="300" height="300" src="https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png">
 </p>
@@ -82,6 +79,6 @@ The following features can be calculated
 
 ### Acknowledgements
 
-![leducq _logo](img align="center" src=https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png)
+![leducq _logo](https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png)
 
 

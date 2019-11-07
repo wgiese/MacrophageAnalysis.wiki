@@ -9,9 +9,9 @@ This is a short overview on the scripts an analysis provided in this repository.
 * skimage
 
 ## Usage
-
-![workflow diagram](img align="center" src=https://github.com/wgiese/MacrophageAnalysis/blob/master/images/workflow.svg)
-
+<p align="center">
+![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/workflow.svg)
+</p>
 The workflow is shown in the diagram above. As input the following files need to be provided
 
 ### Metafile
@@ -26,7 +26,9 @@ The workflow is shown in the diagram above. As input the following files need to
 
 Binary images containing segemented vessels
 
-![workflow diagram](img align="center" src=https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)
+<p align="center">
+![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/151119_2_image05_VES.png)
+</p>
 
 ### X-Y positions of macrophages
 
@@ -74,5 +76,6 @@ The following features can be calculated
 6. n-nearest neighbour ditances among macrophages
 
 ### Acknowledgements
-
+<p align="center">
 ![leducq _logo](img align="center" src=https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png)
+</p>

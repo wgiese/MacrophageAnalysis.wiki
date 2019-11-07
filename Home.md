@@ -84,3 +84,6 @@ The following features can be calculated
 <p align="center">
 ![leducq _logo](img align="center" src=https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png)
 </p>
+<p align="center">
+<src="https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png">
+</p>

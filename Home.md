@@ -75,10 +75,10 @@ The following features can be calculated
 3. nearest distance of macrophages to thin vessels (here thin is defined by a threshold on the vessel area)
 4. normalized distance of macrophages to the vessels (here the distances are normalized to the distances that would stem from a completely random distribution)
 5. occupancy of vessels
-6. n-nearest neighbour ditances among macrophages
+6. n-nearest neighbor distances among macrophages
 
 ### Acknowledgements
 
-![leducq _logo](https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png)
+![leducq_logo](https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png)
 
 

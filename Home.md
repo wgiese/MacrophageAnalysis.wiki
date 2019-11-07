@@ -81,9 +81,7 @@ The following features can be calculated
 6. n-nearest neighbour ditances among macrophages
 
 ### Acknowledgements
+
 <p align="center">
-![leducq _logo](img align="center" src=https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png)
-</p>
-<p align="center">
-<img width="300" height="300" src="https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png">
+<img width="300" height="200" src="https://fondationleducq.org/wp-content/uploads/2014/04/leducq-logo2.png">
 </p>

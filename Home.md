@@ -44,14 +44,16 @@ Binary images containing segemented vessels
 
 The parameter file has the following content
 ```
-{
     "data_directory": "/directory/to/your/data/",
     "output_directory": "/directory/to/your/output/",
     "meta_data_file" : "meta_file",
     "subfolder_vessel_images" : "subfolder/",
-    "macrophage_channel"  : ["macrophage_channel1","macrophage_channel2"],
-    "occupancy_radius" : 10.0
-}
+    "type_column" : "tumor_type",
+    "macrophage_channel"  : ["macrophage_channel1", "macrophage_channel2"],
+    "macrophage_position_files"   : ["macrophage_channel1_files","macrophage_channel2_files"],  
+    "selected_feature" : ["distance_vessels"],
+    "occupancy_radius" : 10.0,
+    "occupancy_sampling" : 10000
 ```
 
 Here you can adjust folder names and channel names etc.

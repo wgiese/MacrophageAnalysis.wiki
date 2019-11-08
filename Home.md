@@ -1,6 +1,6 @@
 # Macrophage Analysis Wiki
 
-This is a short overview on the scripts an analysis provided in this repository. The analysis tools are written in Python 3.6, the following python modules need to be installed:
+This is a short overview on the scripts used for. The analysis tools are written in Python 3.6, the following python modules need to be installed:
 * numpy 
 * seaborn
 * matplotlib

@@ -37,8 +37,8 @@ Binary images containing segemented vessels
 |     | X | Y |
 | ------------- |:-------------:| -----:|
 | 1 | 225 | 37 |
-| 1 | 186 | 220 |
-| 1 | 160 | 279 |
+| 2 | 186 | 220 |
+| 3 | 160 | 279 |
 
 ### Parameter file
 

@@ -4,7 +4,7 @@ This is a short overview on the scripts used for analyse spatial patterns of mac
 * numpy 
 * seaborn
 * matplotlib
-* pandas as pd
+* pandas
 * scipy
 * skimage
 

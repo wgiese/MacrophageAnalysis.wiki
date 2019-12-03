@@ -8,6 +8,8 @@ This is a short overview on the scripts used for analyse spatial patterns of mac
 * seaborn
 * matplotlib
 * skimage
+* json
+* argparse
 
 ## Usage
 

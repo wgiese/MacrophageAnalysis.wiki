@@ -59,10 +59,7 @@ The parameter file has the following content
     "occupancy_sampling" : 10000
 ```
 
-Here you can adjust folder names and channel names etc.
-
-
-
+The default parameter file needs to be adjusted according to the local environment and column names of the input key-file.
 
 
 ## Features

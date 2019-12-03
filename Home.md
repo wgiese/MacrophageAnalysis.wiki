@@ -17,7 +17,7 @@ This is a short overview on the scripts used for analyse spatial patterns of mac
 ![workflow diagram](https://github.com/wgiese/MacrophageAnalysis/blob/master/images/workflow.svg)
 
 
-The workflow is shown in the diagram above. As input the following files need to be provided
+The workflow is shown in the diagram above. As input the following files need to be provided.
 
 ### Metafile
 

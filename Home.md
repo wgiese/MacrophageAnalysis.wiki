@@ -1,12 +1,12 @@
 # Macrophage Analysis Wiki
 
-This is a short overview on the scripts used for analyse spatial patterns of macrophage distributions. The analysis tools are written in Python 3.6, the following python modules need to be installed:
+This is a short overview on the scripts used for analyse spatial patterns of macrophage distributions. The analysis tools are implemented in Python 3.6, the following Python modules need to be installed:
 
 * numpy 
+* scipy
+* pandas
 * seaborn
 * matplotlib
-* pandas
-* scipy
 * skimage
 
 ## Usage
